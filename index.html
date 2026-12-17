@@ -1,1 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>store</title>
+</head>
+<body style="text-align: center; margin-top: 50px; font-family: Arial, sans-serif;">
 
+    <div style="display: inline-block; margin: 15px; vertical-align: top;">
+        <img src="blanket.jpg" alt="blanket" width="250" style="cursor: pointer;" onclick="openFull('blanket.jpg')">
+        <br><br>
+        <button style="background-color: #6EE7B7; font-size: 13px; cursor: pointer;" onclick="openFull('blanket.jpg')">buy</button>
+    </div>
+
+    <div style="display: inline-block; margin: 15px; vertical-align: top;">
+        <img src="water.jpg" alt="Стакан воды" width="250" style="cursor: pointer;" onclick="openFull('water.jpg')">
+        <br><br>
+        <button style="background-color: #6EE7B7; font-size: 13px; cursor: pointer;" onclick="openFull('water.jpg')">buy</button>
+    </div>
+
+    <div style="display: inline-block; margin: 15px; vertical-align: top;">
+        <img src="kefir.jpg" alt="kefir" width="250" style="cursor: pointer;" onclick="openFull('kefir.jpg')">
+        <br><br>
+        <button style="background-color: #6EE7B7; font-size: 13px; cursor: pointer;" onclick="openFull('kefir.jpg')">buy</button>
+    </div>
+
+    <div id="full" onclick="this.style.display='none'" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.9); flex-direction: column; justify-content: center; align-items: center; cursor: pointer; z-index: 999;">
+        <img id="full-img" src="" alt="" style="max-width: 90%; max-height: 80%;">
+        <p style="color: #fff; font-size: 18px; margin-top: 15px;">dm to buy @buythingsthatgood</p>
+    </div>
+
+    <script>
+        function openFull(src) {
+            document.getElementById('full-img').src = src;
+            document.getElementById('full').style.display = 'flex';
+        }
+    </script>
+
+</body>
+</html>
